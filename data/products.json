@@ -1,13 +1,13 @@
 {
   "source": "https://kep.uz/api/landing-page-statistics",
-  "observedUtc": "2026-11-30T14:23:58.367462+00:00",
-  "displayDate": "2026-11-30",
+  "observedUtc": "2026-12-01T21:55:51.515028+00:00",
+  "displayDate": "2026-12-02",
   "timezone": "Asia/Tashkent",
   "metrics": {
-    "users": 10961,
+    "users": 10980,
     "problems": 2149,
     "competitions": 378,
-    "attempts": 450028
+    "attempts": 450418
   },
   "scope": {
     "users": "registered users",

@@ -2,11 +2,13 @@
 
 ## Artwork
 
-The NB banner, achievement cards, product diagrams and technology board are local, theme-aware SVG assets. Static labels use outlined Inter and JetBrains Mono; large headings include a few Alpha Lyrae glyphs. Typography renders consistently without external font requests. Live platform counters remain text so the daily workflow can refresh them. The SIL Open Font Licenses are included in `assets/licenses/`.
+The [profile images](assets/profile/) are local WebP files. The 1800 × 476 banner shows Khiva in two color schemes. Each 1000 × 486 project illustration links to a case study in the reader’s language. The artwork uses Inter, JetBrains Mono and a few pixel glyphs from Alpha Lyrae. Font licenses are in [assets/licenses](assets/licenses/).
 
-Achievement cards use a trophy, the Codeforces bars and the original KEP mark. Dark and light variants share the same dimensions and hierarchy. The Codeforces badge records the peak rating; the history chart provides dated rating data.
+The KEP.uz keyboard shows a line of KEPLang code. The Restoplus receipt, Nexa route and HET meter use sample data. The Khiva and café backgrounds were generated for the portfolio artwork. The lettering, logos, receipt, route and meter were laid out separately.
 
-Technology marks come from [Simple Icons](https://github.com/simple-icons/simple-icons), distributed under CC0. Product marks and company names retain their respective owners’ rights. The illustrations describe engineering boundaries; they are not application screenshots.
+The Yandex Cup banner uses a photograph of Nazarbek published by [UzNews](https://uznews.uz/uz/news/105428) before the final. The [official standings](https://new.contest.yandex.com/contests/86107/leaderboard) record first place with 158 points in the [Frontend track](https://www.it-park.uz/index.php/en/itpark/news/developers-from-uzbekistan-became-the-winners-of-yandex-cup-2025).
+
+The technology grid and statistics are SVGs with light and dark variants. Technology marks come from [Simple Icons](https://github.com/simple-icons/simple-icons), distributed under CC0. Product names and logos belong to their respective owners.
 
 ## Statistics tools
 
@@ -25,4 +27,4 @@ The custom snapshot in `data/metrics.json` separately enumerates public, origina
 
 GitHub retrieval or card-validation failure stops replacement charts from being committed. If Codeforces or KEP.uz is unavailable, the corresponding previous data, cards and observation date are retained. KEP counters are checked for numeric type and range; tests cover malformed counters, failed retrieval and the Tashkent date boundary.
 
-The Cafe Postcode 200+ branch figure is the maintainer’s product operating count. It is not a live GitHub statistic or a deployment count for one repository. Yandex Cup, ICPC and other competition results have separate links in the README.
+The figure of 200+ restaurant locations comes from the maintainer’s count of Restoplus installations. Competition results link to standings or event reports in the README.

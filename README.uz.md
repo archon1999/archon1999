@@ -1,82 +1,69 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Nazarbek Baltabaev — Software Engineer" width="100%"></picture>
+<a href="https://nazarbek.me/uz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/khiva-dark.webp"><img src="assets/profile/khiva-light.webp" alt="Nazarbek Baltabaev — Dasturiy ta’minot muhandisi" width="100%"></picture></a>
 
-[English](README.md) · [O‘zbekcha](README.uz.md) · [Русский](README.ru.md)
+[English](README.md) · **O‘zbekcha** · [Русский](README.ru.md)
 
-**Software Engineer · KEP.uz asoschisi · Yandex Cup 2025 Frontend g‘olibi.**
+Men urganchlik dasturchiman. [KEP.uz](https://kep.uz/) platformasiga asos solganman. U yerda dasturlash bo‘yicha masalalar tuzaman va musobaqalar o‘tkazaman.
 
-Dasturiy tizimlar — arxitekturadan amaliy yechimgacha: mahsulot interfeyslari, backend xizmatlari, judge infratuzilmasi va avtomatlashtirish. Urganch, O‘zbekiston.
+[Portfolio](https://nazarbek.me/uz/) · [CV (PDF)](https://nazarbek.me/cv/Nazarbek-Baltabaev-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/nazarbekbaltabaev/) · [Telegram](https://t.me/archon1999) · [Email](mailto:nazarbek.baltabaev@gmail.com)
 
-<p>
-<a href="https://new.contest.yandex.com/contests/86107/leaderboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-yandex-dark.svg"><img src="assets/badge-yandex-light.svg" alt="Yandex Cup 2025 — Frontend 1st" width="32%"></picture></a>
-<a href="https://codeforces.com/profile/Odminbey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-codeforces-dark.svg"><img src="assets/badge-codeforces-light.svg" alt="Codeforces Master — peak 2157" width="32%"></picture></a>
-<a href="https://kep.uz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-kep-dark.svg"><img src="assets/badge-kep-light.svg" alt="KEP.uz founder" width="32%"></picture></a>
-</p>
+## Tanlangan loyihalar
 
-## Dasturlash platformasi
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/kep-overview-dark.svg"><img src="assets/kep-overview-light.svg" alt="KEP.uz — registered users, visible problems, contests and submissions" width="100%"></picture>
-
-KEP.uz asoschisi: React ish maydoni, Django xizmatlari va online judge infratuzilmasi. Platformaning ochiq statistikasi KEP.uz’dan yangilanadi.
-
-[Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kep.md) · [Kod](https://github.com/archon1999/kep-frontend) · [Tizim xaritasi](https://github.com/users/archon1999/projects/1) · [Sayt](https://kep.uz/) · [Ma’lumotlar](data/products.json)
-
-## Restoran tizimlari
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cafe-overview-dark.svg"><img src="assets/cafe-overview-light.svg" alt="Cafe Postcode — POS, local agent, devices and Django backend" width="100%"></picture>
-
-Cafe Postcode’ni to‘liq bir o‘zim yaratganman: POS, restoran jarayonlari, qurilma integratsiyalari va lokal agent orqali oflayn ish. Tizim **200+ shoxobchada** ishlaydi.
-
-[Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/cafe-postcode.md)
-
-## Loyihalar va muhandislik
-
-| Loyiha | Muhandislik hissasi | Havolalar |
-| --- | --- | --- |
-| **KEP.uz** | Dasturlash ish maydonlari, musobaqalar, ta’lim va ajratilgan online judge. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kep.md) · [Kod](https://github.com/archon1999/kep-frontend) · [Sayt](https://kep.uz/) |
-| **HET Billing** | Respublika elektr billingi. Bog‘liq ilovalarda 10 frontend dasturchiga rahbarlik. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/het-billing.md) · [Sayt](https://cabinet.het.uz/) |
-| **Nexa TMS AI** | Transport operatsiyalari, dispetcherlik, texnik xizmat, ish haqi va moliyaviy hisobotlar. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/nexa.md) · [Sayt](https://nexa-tms.ai/) |
-| **Cafe Postcode** | Restoran POS’i, operatsiyalar, qurilmalar va oflayn sinxronlash. 200+ shoxobchada ishlaydi. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/cafe-postcode.md) · [Sayt](https://cafe-postcode.uz/) |
-| **Energo Nazorat** | Energetika monitoringi va hisobotlari: Angular interfeyslari va Django xizmatlari. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/energo-nazorat.md) |
-| **Smart Billing 360** | Germaniyadagi bino va xonadonlar uchun issiq suv, sovuq suv va elektr billingi. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/smart-billing-360.md) |
-| **IOI 2026** | HTC a’zosi: ishtirokchi Linux muhitlari, virtual mashinalar, debugging va oflayn resurslar. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/ioi-2026.md) · [Sayt](https://ioi2026.uz/) |
-| **cp.uz** | O‘zbekcha algoritmlar ma’lumotnomasi, o‘quv yo‘llari va olimpiada arxivi. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/cp-uz.md) · [Kod](https://github.com/cp-uz/cp-uz) · [Sayt](https://cp.uz/) |
-| **KuyLab** | MIDI ijrosi, vizual notalar va bosqichli mashqlar bilan pianino o‘rganish studiyasi. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kuylab.md) · [Kod](https://github.com/archon1999/kuylab) · [Sayt](https://kuylab.uz/) |
-| **Deenly** | Arab tili, kutubxona, taqvim va eslatmalar — veb hamda Telegram’da umumiy profil. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/deenly.md) · [Kod](https://github.com/archon1999/DeenlyBot) · [Sayt](https://deenly.uz/) |
-| **KEPScience** | Interaktiv fan: maqolalar, tushunchalar atlasi, modellar va o‘quv o‘yinlari. | [Loyiha haqida](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kepscience.md) · [Sayt](https://science.kep.uz/) |
-| **Rokirovka.uz** | O‘zbekcha shaxmat darslari, taktik masalalar, o‘yinlar, turnirlar va Stockfish tahlili. | [Keys](https://github.com/archon1999/engineering-portfolio/blob/main/projects/rokirovka.md) · [Source](https://github.com/archon1999/rokirovka) · [Website](https://rokirovka.uz/) |
-
-[Arxitektura izohlari va barcha 12 loyiha](https://github.com/archon1999/engineering-portfolio)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/uz/work/kep/"><img src="assets/profile/kep.webp" alt="KEP.uz" width="100%"></a>
+      <p><strong><a href="https://nazarbek.me/uz/work/kep/">KEP.uz</a></strong> uchun kod muharriri va yechimlarni tekshirish tizimini yaratdim. Masalalarni Xorazm shevasiga asoslangan <a href="https://lang.kep.uz/">KEPLang</a> tilida ham yechish mumkin.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/uz/work/restoplus/"><img src="assets/profile/restoplus.webp" alt="Restoplus" width="100%"></a>
+      <p>Men yaratgan <strong><a href="https://nazarbek.me/uz/work/restoplus/">Restoplus</a></strong> kassa tizimi <strong>200 dan ortiq filialda</strong> ishlaydi. Internet uzilsa ham buyurtma olish mumkin.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/uz/work/nexa/"><img src="assets/profile/nexa.webp" alt="Nexa TMS AI" width="100%"></a>
+      <p>Newmax’da <strong><a href="https://nazarbek.me/uz/work/nexa/">Nexa TMS AI</a></strong> frontend jamoasini boshqardim. Hozir React va Go’da dispetcherlar uchun dastur yozaman.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/uz/work/het-billing/"><img src="assets/profile/het.webp" alt="HET Billing" width="100%"></a>
+      <p><strong><a href="https://nazarbek.me/uz/work/het-billing/">HET Billing</a></strong> loyihasida <strong>10 nafar frontend dasturchiga</strong> rahbarlik qildim. UZINFOCOM’da elektr hisob-kitobi tizimi va shaxsiy kabinetni yaratdik.</p>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>Jamoalar va mas’uliyat</summary>
+<summary>KEP.uz raqamlarda</summary>
 
-**Newmax Group LLC:** Nexa TMS AI, Frontend Lead → Senior Full-Stack. **UZINFOCOM:** HET Billing frontend yetakchiligi va Energo Nazorat full-stack ishlari. **K-Tech (Khorezm Tech):** Smart Billing 360 frontend. **Raqamli ta’limni rivojlantirish markazi:** IOI 2026 Host Technical Committee (HTC) a’zosi, shartnoma asosidagi texnik ishlar.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/kep-overview-dark.svg"><img src="assets/kep-overview-light.svg" alt="KEP.uz foydalanuvchilari, masalalar, musobaqalar va yuborilgan yechimlar" width="100%"></picture>
+
+[KEP.uz](https://kep.uz/) · [Frontend kodi](https://github.com/archon1999/kep-frontend) · [Tizim sxemasi](https://github.com/users/archon1999/projects/1) · [KEPLang](https://lang.kep.uz/) · [Ma’lumotlar](data/products.json)
 
 </details>
 
-## Muhandislik steki
+<details>
+<summary>Yana sakkizta loyiha</summary>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="React, TypeScript, Angular, MUI, Python, Django, FastAPI, Go, PostgreSQL, Redis, Docker, Linux, Git and C++" width="100%"></picture>
+- **[IOI 2026](https://nazarbek.me/uz/work/ioi-2026/)** — Raqamli ta’limni rivojlantirish markazi bilan shartnoma asosida texnik qo‘mita (HTC) a’zosi sifatida ishtirokchilar uchun Linux virtual mashinalari va oflayn vositalarni tayyorladim.
+- **[Energo Nazorat](https://nazarbek.me/uz/work/energo-nazorat/)** — UZINFOCOM’da Angular va Django yordamida energiya sarfini kuzatish va hisobot tayyorlash ustida ishladim.
+- **[Smart Billing 360](https://nazarbek.me/uz/work/k-tech/)** — K-Tech’da Germaniyadagi uylar uchun suv va elektr hisob-kitobi interfeyslarini yaratdim.
+- **[cp.uz](https://nazarbek.me/uz/work/cp-uz/)** — Algoritmlar bo‘yicha o‘zbekcha qo‘llanma va olimpiada masalalari arxivi. [Manba kodi](https://github.com/cp-uz/cp-uz)
+- **[Rokirovka.uz](https://nazarbek.me/uz/work/rokirovka/)** — O‘zbekcha shaxmat darslari, taktik masalalar va Stockfish yordamida tahlil.
+- **[KuyLab](https://nazarbek.me/uz/work/kuylab/)** — Nota va MIDI yordamida pianino chalishni mashq qilish.
+- **[KEPScience](https://nazarbek.me/uz/work/kepscience/)** — Tabiiy fanlarga oid interaktiv modellar, maqolalar va o‘yinlar.
+- **[Deenly](https://nazarbek.me/uz/work/deenly/)** — Arab tili darslari, kutubxona va eslatmalar. Veb-sayt va Telegram’da ishlaydi.
 
-**Interfeyslar:** React · Angular · TypeScript · MUI · Figma<br>
-**Xizmatlar va ma’lumotlar:** Django/DRF · FastAPI · Go · PostgreSQL · Redis<br>
-**Infratuzilma va avtomatlashtirish:** Docker · Linux · Nginx · CI/CD · Selenium · botlar<br>
-**Asoslar:** C++ · algoritmlar · ma’lumotlar tuzilmalari
+</details>
 
-## Musobaqa dasturlashi
+## Sport dasturlashi
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/yandex-journey-dark.svg"><img src="assets/yandex-journey-light.svg" alt="Yandex Cup: semifinal in 2023, seventh in the 2024 final, Frontend winner in 2025" width="100%"></picture>
+[![Yandex Cup 2025, Frontend yo‘nalishida 158 ball bilan 1-o‘rin](assets/profile/yandex.webp)](https://new.contest.yandex.com/contests/86107/leaderboard)
 
-| Mavsum | Natija |
-| --- | --- |
-| 2023 | Yarim final |
-| 2024 | Finalda 7-o‘rin |
-| [2025](https://new.contest.yandex.com/contests/86107/leaderboard) | **Frontend g‘olibi** |
+Yandex Cup’da 2023-yili yarim finalga chiqdim, 2024-yili finalda 7-o‘rinni oldim. 2025-yili esa **158 ball** bilan [Frontend yo‘nalishida g‘olib bo‘ldim](https://new.contest.yandex.com/contests/86107/leaderboard).
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/codeforces-dark.svg"><img src="assets/codeforces-light.svg" alt="Odminbey — rated Codeforces contest history" width="100%"></picture>
+[Codeforces’da Odminbey](https://codeforces.com/profile/Odminbey) · **Master** · Eng yuqori reytingim **2157** · [C++ yechimlarim](https://github.com/archon1999/competitive-programming)
 
 <details>
-<summary>Boshqa musobaqa natijalari</summary>
+<summary>ICPC, respublika musobaqalari va Codeforces reytingim</summary>
 
 | Musobaqa | Natija |
 | --- | --- |
@@ -87,39 +74,36 @@ Cafe Postcode’ni to‘liq bir o‘zim yaratganman: POS, restoran jarayonlari, 
 | [ICPC Uzbekistan · 2018–2019](https://neerc.ifmo.ru/archive/2019/uzbekistan/standings.html) | 2-o‘rin · jamoa |
 | [ICPC Uzbekistan & Tajikistan · 2019–2020](https://official.contest.yandex.ru/uz2020/contest/23207/standings/) | 1-o‘rin · jamoa |
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/codeforces-dark.svg"><img src="assets/codeforces-light.svg" alt="Odminbey’ning Codeforces reytingi tarixi" width="100%"></picture>
+
 </details>
 
-[C++ / Algoritmlar](https://github.com/archon1999/competitive-programming) · [Codeforces / Odminbey](https://codeforces.com/profile/Odminbey)
+### Musobaqalarni tashkil etish
 
-## Olimpiadalar tashkilotchiligi
-
-KEP.uz va hamkor tadbirlarda musobaqalarni tashkil etish hamda texnik ta’minot.
-
-| Tadbir | Hissa va ko‘lam |
-| --- | --- |
-| [KEP Junior Algorithmics · 2024](https://t.me/KEPuzChannel/1156) | Tashkilotchi · 200+ ishtirokchi; ikki saralash va Xorazmdagi final, 2024-yil iyul. |
-| [REVO CUP · 2025](https://revolution.uz/uz/blog/revo-cup-2025-programming-and-cybersecurity-contest) | REVO Global bilan hamkor tashkilotchi · sport dasturlash va CTF; onlayn saralashlar va Urganchdagi oflayn final, 2025-yil aprel. |
-
-[Tadbirlar va birlamchi manbalar](https://github.com/archon1999/engineering-portfolio/blob/main/community/olympiads.md)
-
-## GitHub faolligi
-
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-stats-dark.svg"><img src="assets/github-stats-light.svg" alt="GitHub statistics" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Languages in public source repositories" width="49%"></picture>
-</p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="GitHub contribution calendar" width="100%"></picture>
+- **[REVO Cup 2026](https://kep.uz/revo-cup-2026)** — Uchala bosqich uchun masalalar tuzdim va yechimlarni o‘zbek, rus va ingliz tillarida tushuntirib berdim.
+- **[REVO Cup 2025](https://kep.uz/revo-cup-2025)** — REVO Global bilan birga dasturlash va kiberxavfsizlik bo‘yicha musobaqa tashkil qildik. Final Urganchda bo‘lib o‘tdi.
+- **[KEP Junior Algorithmics 2024](https://kep.uz/kep-junior-algorithmics-2024)** — Xorazmda **200 dan ortiq ishtirokchi** uchun ikki saralash bosqichi va finalni tashkil qildim.
 
 <details>
-<summary>Faollik seriyalari</summary>
+<summary>Texnologiyalar va GitHub’dagi faolligim</summary>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" alt="GitHub contribution streaks — Asia/Tashkent" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="Men ishlatadigan texnologiyalar — React, TypeScript, Angular, MUI, Python, Django, FastAPI, Go, PostgreSQL, Redis, Docker, Linux, Git, C++" width="100%"></picture>
+
+Dizayn uchun Figma, serverda Nginx, brauzerdagi ishlarni avtomatlashtirish uchun Selenium ishlataman.
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-stats-dark.svg"><img src="assets/github-stats-light.svg" alt="GitHub statistikasi" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Ochiq repozitoriyalardagi kod hajmi bo‘yicha tillar" width="49%"></picture>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Faollik taqvimi" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" alt="Ketma-ket faol kunlar" width="100%"></picture>
+
+[Statistika qanday hisoblanadi](PROFILE-ASSETS.md)
 
 </details>
 
-<sub>GitHub kartalari ochiq repolar ma’lumotlaridan foydalanadi; tillar ulushi kod hajmini ko‘rsatadi. Faollik sonlari yopiq ishlar jami sonini ham qamrashi mumkin. [Vositalar va ma’lumotlar](PROFILE-ASSETS.md).</sub>
+---
 
-## Bog‘lanish
-
-[Telegram](https://t.me/archon1999) · [Email](mailto:nazarbek.baltabaev@gmail.com) · [Codeforces](https://codeforces.com/profile/Odminbey) · [FL.ru](https://www.fl.ru/users/nazarbek-baltab/portfolio/)
+[Dasturlashdagi yo‘lim](https://nazarbek.me/uz/journey/) · [GitHub](https://github.com/archon1999?tab=repositories) · [FL.ru](https://www.fl.ru/users/nazarbek-baltab/portfolio/) · [Email](mailto:nazarbek.baltabaev@gmail.com)

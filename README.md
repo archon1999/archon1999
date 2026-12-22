@@ -1,82 +1,69 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Nazarbek Baltabaev — Software Engineer" width="100%"></picture>
+<a href="https://nazarbek.me/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/khiva-dark.webp"><img src="assets/profile/khiva-light.webp" alt="Nazarbek Baltabaev — Software Engineer" width="100%"></picture></a>
 
-[English](README.md) · [O‘zbekcha](README.uz.md) · [Русский](README.ru.md)
+**English** · [O‘zbekcha](README.uz.md) · [Русский](README.ru.md)
 
-**Software Engineer · KEP.uz founder · Yandex Cup 2025 Frontend winner.**
+I’m a software engineer from Urgench, Uzbekistan. I founded [KEP.uz](https://kep.uz/), where I write programming problems and run contests.
 
-Software systems, from architecture to implementation: product interfaces, backend services, judging infrastructure and automation. Based in Urgench, Uzbekistan.
+[Portfolio](https://nazarbek.me/en/) · [CV (PDF)](https://nazarbek.me/cv/Nazarbek-Baltabaev-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/nazarbekbaltabaev/) · [Telegram](https://t.me/archon1999) · [Email](mailto:nazarbek.baltabaev@gmail.com)
 
-<p>
-<a href="https://new.contest.yandex.com/contests/86107/leaderboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-yandex-dark.svg"><img src="assets/badge-yandex-light.svg" alt="Yandex Cup 2025 — Frontend 1st" width="32%"></picture></a>
-<a href="https://codeforces.com/profile/Odminbey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-codeforces-dark.svg"><img src="assets/badge-codeforces-light.svg" alt="Codeforces Master — peak 2157" width="32%"></picture></a>
-<a href="https://kep.uz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-kep-dark.svg"><img src="assets/badge-kep-light.svg" alt="KEP.uz founder" width="32%"></picture></a>
-</p>
+## Selected projects
 
-## The programming platform
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/kep-overview-dark.svg"><img src="assets/kep-overview-light.svg" alt="KEP.uz — registered users, visible problems, contests and submissions" width="100%"></picture>
-
-Founded and built KEP.uz across the React workspace, Django services and online-judge infrastructure. Public platform statistics are refreshed from KEP.uz.
-
-[Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kep.md) · [Source](https://github.com/archon1999/kep-frontend) · [System map](https://github.com/users/archon1999/projects/1) · [Website](https://kep.uz/) · [Data](data/products.json)
-
-## Restaurant systems
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cafe-overview-dark.svg"><img src="assets/cafe-overview-light.svg" alt="Cafe Postcode — POS, local agent, devices and Django backend" width="100%"></picture>
-
-Built Cafe Postcode end to end: POS, restaurant operations, device integrations and the local-agent/offline path. The product is used in **200+ branches**.
-
-[Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/cafe-postcode.md)
-
-## Products & engineering
-
-| Project | Engineering contribution | Explore |
-| --- | --- | --- |
-| **KEP.uz** | Programming workspaces, contests, learning and an isolated online judge. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kep.md) · [Source](https://github.com/archon1999/kep-frontend) · [Website](https://kep.uz/) |
-| **HET Billing** | National electricity billing. Led 10 frontend engineers across connected applications. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/het-billing.md) · [Website](https://cabinet.het.uz/) |
-| **Nexa TMS AI** | Transport operations, dispatch, maintenance, payroll and financial reporting. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/nexa.md) · [Website](https://nexa-tms.ai/) |
-| **Cafe Postcode** | Restaurant POS, operations, devices and offline synchronization. Used in 200+ branches. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/cafe-postcode.md) · [Website](https://cafe-postcode.uz/) |
-| **Energo Nazorat** | Energy monitoring and reporting, with Angular interfaces and Django services. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/energo-nazorat.md) |
-| **Smart Billing 360** | Hot-water, cold-water and electricity billing for buildings and apartments in Germany. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/smart-billing-360.md) |
-| **IOI 2026** | HTC member: contestant Linux environments, virtual machines, debugging and offline resources. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/ioi-2026.md) · [Website](https://ioi2026.uz/) |
-| **cp.uz** | Uzbek algorithms reference, learning paths and olympiad archives. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/cp-uz.md) · [Source](https://github.com/cp-uz/cp-uz) · [Website](https://cp.uz/) |
-| **KuyLab** | A piano learning studio with MIDI playback, score visualization and guided practice. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kuylab.md) · [Source](https://github.com/archon1999/kuylab) · [Website](https://kuylab.uz/) |
-| **Deenly** | Arabic learning, a library, calendar and reminders across the web and Telegram. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/deenly.md) · [Source](https://github.com/archon1999/DeenlyBot) · [Website](https://deenly.uz/) |
-| **KEPScience** | Interactive science: articles, concept maps, models and educational games. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kepscience.md) · [Website](https://science.kep.uz/) |
-| **Rokirovka.uz** | Uzbek chess lessons, tactical puzzles, games, tournaments and Stockfish analysis. | [Case study](https://github.com/archon1999/engineering-portfolio/blob/main/projects/rokirovka.md) · [Source](https://github.com/archon1999/rokirovka) · [Website](https://rokirovka.uz/) |
-
-[Architecture notes and all 12 projects](https://github.com/archon1999/engineering-portfolio)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/en/work/kep/"><img src="assets/profile/kep.webp" alt="KEP.uz" width="100%"></a>
+      <p>I built the <strong><a href="https://nazarbek.me/en/work/kep/">KEP.uz</a></strong> editor and online judge. They support <a href="https://lang.kep.uz/">KEPLang</a>, a language based on the Khorezm dialect of Uzbek.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/en/work/restoplus/"><img src="assets/profile/restoplus.webp" alt="Restoplus" width="100%"></a>
+      <p>I built <strong><a href="https://nazarbek.me/en/work/restoplus/">Restoplus</a></strong>, a POS system used at <strong>200+ restaurant locations</strong>. Orders taken offline sync when the internet returns.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/en/work/nexa/"><img src="assets/profile/nexa.webp" alt="Nexa TMS AI" width="100%"></a>
+      <p>I led frontend development for <strong><a href="https://nazarbek.me/en/work/nexa/">Nexa TMS AI</a></strong> at Newmax. I now build dispatch tools in React and Go.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/en/work/het-billing/"><img src="assets/profile/het.webp" alt="HET Billing" width="100%"></a>
+      <p>I led <strong>10 frontend engineers</strong> at UZINFOCOM. We built <strong><a href="https://nazarbek.me/en/work/het-billing/">HET Billing</a></strong> and a portal for checking electricity bills.</p>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>Teams & responsibility</summary>
+<summary>KEP.uz in numbers</summary>
 
-**Newmax Group LLC:** Nexa TMS AI, Frontend Lead → Senior Full-Stack. **UZINFOCOM:** HET Billing frontend leadership and Energo Nazorat full-stack engineering. **K-Tech (Khorezm Tech):** Smart Billing 360 frontend. **Digital Education Development Center:** IOI 2026 Host Technical Committee (HTC) member, contract-based technical work.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/kep-overview-dark.svg"><img src="assets/kep-overview-light.svg" alt="KEP.uz users, problems, contests and submissions" width="100%"></picture>
+
+[KEP.uz](https://kep.uz/) · [Frontend code](https://github.com/archon1999/kep-frontend) · [System map](https://github.com/users/archon1999/projects/1) · [KEPLang](https://lang.kep.uz/) · [Data](data/products.json)
 
 </details>
 
-## Engineering toolkit
+<details>
+<summary>Eight more projects</summary>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="React, TypeScript, Angular, MUI, Python, Django, FastAPI, Go, PostgreSQL, Redis, Docker, Linux, Git and C++" width="100%"></picture>
+- **[IOI 2026](https://nazarbek.me/en/work/ioi-2026/)** — As a member of the Host Technical Committee, I prepared Linux virtual machines and offline tools for contestants under contract with the Digital Education Development Center.
+- **[Energo Nazorat](https://nazarbek.me/en/work/energo-nazorat/)** — I worked on energy monitoring and reports at UZINFOCOM using Angular and Django.
+- **[Smart Billing 360](https://nazarbek.me/en/work/k-tech/)** — At K-Tech I built interfaces for water and electricity billing in Germany.
+- **[cp.uz](https://nazarbek.me/en/work/cp-uz/)** — An Uzbek guide to algorithms with problems from past olympiads. [Source code](https://github.com/cp-uz/cp-uz)
+- **[Rokirovka.uz](https://nazarbek.me/en/work/rokirovka/)** — Chess lessons in Uzbek, tactical puzzles and Stockfish analysis.
+- **[KuyLab](https://nazarbek.me/en/work/kuylab/)** — Piano practice with sheet music and MIDI playback.
+- **[KEPScience](https://nazarbek.me/en/work/kepscience/)** — Interactive science models, articles and games.
+- **[Deenly](https://nazarbek.me/en/work/deenly/)** — Arabic lessons, a library and reminders on the web and Telegram.
 
-**Interfaces:** React · Angular · TypeScript · MUI · Figma<br>
-**Services & data:** Django/DRF · FastAPI · Go · PostgreSQL · Redis<br>
-**Infrastructure & automation:** Docker · Linux · Nginx · CI/CD · Selenium · bots<br>
-**Foundations:** C++ · algorithms · data structures
+</details>
 
 ## Competitive programming
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/yandex-journey-dark.svg"><img src="assets/yandex-journey-light.svg" alt="Yandex Cup: semifinal in 2023, seventh in the 2024 final, Frontend winner in 2025" width="100%"></picture>
+[![Yandex Cup 2025, first place in Frontend with 158 points](assets/profile/yandex.webp)](https://new.contest.yandex.com/contests/86107/leaderboard)
 
-| Season | Result |
-| --- | --- |
-| 2023 | Semifinalist |
-| 2024 | 7th in the final |
-| [2025](https://new.contest.yandex.com/contests/86107/leaderboard) | **Frontend winner** |
+I reached the Yandex Cup semifinals in 2023, finished seventh in 2024 and [won the Frontend track in 2025](https://new.contest.yandex.com/contests/86107/leaderboard) with **158 points**.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/codeforces-dark.svg"><img src="assets/codeforces-light.svg" alt="Odminbey — rated Codeforces contest history" width="100%"></picture>
+[Odminbey on Codeforces](https://codeforces.com/profile/Odminbey) · **Master** · Peak rating **2157** · [C++ solutions](https://github.com/archon1999/competitive-programming)
 
 <details>
-<summary>More competition results</summary>
+<summary>ICPC, national competitions and Codeforces history</summary>
 
 | Competition | Result |
 | --- | --- |
@@ -87,39 +74,36 @@ Built Cafe Postcode end to end: POS, restaurant operations, device integrations 
 | [ICPC Uzbekistan · 2018–2019](https://neerc.ifmo.ru/archive/2019/uzbekistan/standings.html) | 2nd · team |
 | [ICPC Uzbekistan & Tajikistan · 2019–2020](https://official.contest.yandex.ru/uz2020/contest/23207/standings/) | 1st · team |
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/codeforces-dark.svg"><img src="assets/codeforces-light.svg" alt="Codeforces rating history for Odminbey" width="100%"></picture>
+
 </details>
 
-[C++ / Algorithms](https://github.com/archon1999/competitive-programming) · [Codeforces / Odminbey](https://codeforces.com/profile/Odminbey)
+### Contests I helped organize
 
-## Olympiad organization
+- **[REVO Cup 2026](https://kep.uz/revo-cup-2026)** — I wrote problems for all three rounds and explained the solutions in Uzbek, Russian and English.
+- **[REVO Cup 2025](https://kep.uz/revo-cup-2025)** — I co-organized the programming and cybersecurity competitions with REVO Global. We held the final in Urgench.
+- **[KEP Junior Algorithmics 2024](https://kep.uz/kep-junior-algorithmics-2024)** — I organized two qualifiers and a final in Khorezm for **200+ participants**.
 
-Contest organization and technical delivery through KEP.uz and partner events.
+<details>
+<summary>Tools and GitHub activity</summary>
 
-| Event | Contribution & scope |
-| --- | --- |
-| [KEP Junior Algorithmics · 2024](https://t.me/KEPuzChannel/1156) | Organizer · 200+ participants; two qualifiers and a final in Khorezm, July 2024. |
-| [REVO CUP · 2025](https://revolution.uz/uz/blog/revo-cup-2025-programming-and-cybersecurity-contest) | Co-organizer with REVO Global · programming and CTF; online qualifiers and an offline final in Urgench, April 2025. |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="Technologies I use — React, TypeScript, Angular, MUI, Python, Django, FastAPI, Go, PostgreSQL, Redis, Docker, Linux, Git, C++" width="100%"></picture>
 
-[Event record & primary sources](https://github.com/archon1999/engineering-portfolio/blob/main/community/olympiads.md)
-
-## GitHub activity
+I use Figma for design, Nginx to serve web apps and Selenium to automate browser tasks.
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-stats-dark.svg"><img src="assets/github-stats-light.svg" alt="GitHub statistics" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Languages in public source repositories" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Languages by source bytes" width="49%"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="GitHub contribution calendar" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Contribution calendar" width="100%"></picture>
 
-<details>
-<summary>Contribution streaks</summary>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" alt="Contribution streaks" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" alt="GitHub contribution streaks — Asia/Tashkent" width="100%"></picture>
+[How the statistics work](PROFILE-ASSETS.md)
 
 </details>
 
-<sub>GitHub cards use public repository data; languages measure source bytes. Contribution counts can include private activity totals. [Tools & data scope](PROFILE-ASSETS.md).</sub>
+---
 
-## Connect
-
-[Telegram](https://t.me/archon1999) · [Email](mailto:nazarbek.baltabaev@gmail.com) · [Codeforces](https://codeforces.com/profile/Odminbey) · [FL.ru](https://www.fl.ru/users/nazarbek-baltab/portfolio/)
+[My programming journey](https://nazarbek.me/en/journey/) · [GitHub](https://github.com/archon1999?tab=repositories) · [FL.ru](https://www.fl.ru/users/nazarbek-baltab/portfolio/) · [Email](mailto:nazarbek.baltabaev@gmail.com)

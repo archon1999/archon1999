@@ -1,82 +1,69 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Nazarbek Baltabaev — Software Engineer" width="100%"></picture>
+<a href="https://nazarbek.me/ru/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/khiva-dark.webp"><img src="assets/profile/khiva-light.webp" alt="Назарбек Балтабаев — Инженер-программист" width="100%"></picture></a>
 
-[English](README.md) · [O‘zbekcha](README.uz.md) · [Русский](README.ru.md)
+[English](README.md) · [O‘zbekcha](README.uz.md) · **Русский**
 
-**Software Engineer · Основатель KEP.uz · Победитель Yandex Cup 2025 во Frontend.**
+Я разработчик из Ургенча, Узбекистан. Основал [KEP.uz](https://kep.uz/), где составляю задачи и провожу соревнования по программированию.
 
-Программные системы — от архитектуры до реализации: продуктовые интерфейсы, backend-сервисы, инфраструктура проверки кода и автоматизация. Ургенч, Узбекистан.
+[Портфолио](https://nazarbek.me/ru/) · [CV (PDF)](https://nazarbek.me/cv/Nazarbek-Baltabaev-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/nazarbekbaltabaev/) · [Telegram](https://t.me/archon1999) · [Почта](mailto:nazarbek.baltabaev@gmail.com)
 
-<p>
-<a href="https://new.contest.yandex.com/contests/86107/leaderboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-yandex-dark.svg"><img src="assets/badge-yandex-light.svg" alt="Yandex Cup 2025 — Frontend 1st" width="32%"></picture></a>
-<a href="https://codeforces.com/profile/Odminbey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-codeforces-dark.svg"><img src="assets/badge-codeforces-light.svg" alt="Codeforces Master — peak 2157" width="32%"></picture></a>
-<a href="https://kep.uz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-kep-dark.svg"><img src="assets/badge-kep-light.svg" alt="KEP.uz founder" width="32%"></picture></a>
-</p>
+## Избранные проекты
 
-## Платформа для программирования
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/kep-overview-dark.svg"><img src="assets/kep-overview-light.svg" alt="KEP.uz — registered users, visible problems, contests and submissions" width="100%"></picture>
-
-Основатель KEP.uz: React-пространство, сервисы Django и инфраструктура online judge. Публичная статистика платформы обновляется из KEP.uz.
-
-[О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kep.md) · [Код](https://github.com/archon1999/kep-frontend) · [Карта системы](https://github.com/users/archon1999/projects/1) · [Сайт](https://kep.uz/) · [Данные](data/products.json)
-
-## Ресторанные системы
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cafe-overview-dark.svg"><img src="assets/cafe-overview-light.svg" alt="Cafe Postcode — POS, local agent, devices and Django backend" width="100%"></picture>
-
-Самостоятельно создал Cafe Postcode: POS, ресторанные процессы, интеграции устройств и офлайн-работу через локальный агент. Система используется в **200+ филиалах**.
-
-[О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/cafe-postcode.md)
-
-## Проекты и инженерия
-
-| Проект | Инженерный вклад | Ссылки |
-| --- | --- | --- |
-| **KEP.uz** | Рабочие пространства, соревнования, обучение и изолированная проверка кода. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kep.md) · [Код](https://github.com/archon1999/kep-frontend) · [Сайт](https://kep.uz/) |
-| **HET Billing** | Национальный биллинг электроэнергии. Руководство 10 frontend-разработчиками. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/het-billing.md) · [Сайт](https://cabinet.het.uz/) |
-| **Nexa TMS AI** | Транспортные операции, диспетчеризация, обслуживание, расчёты и финансовые отчёты. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/nexa.md) · [Сайт](https://nexa-tms.ai/) |
-| **Cafe Postcode** | Ресторанный POS, операции, устройства и офлайн-синхронизация. Используется в 200+ филиалах. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/cafe-postcode.md) · [Сайт](https://cafe-postcode.uz/) |
-| **Energo Nazorat** | Мониторинг энергетики и отчётность: интерфейсы Angular и сервисы Django. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/energo-nazorat.md) |
-| **Smart Billing 360** | Биллинг горячей и холодной воды, электроэнергии для зданий и квартир в Германии. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/smart-billing-360.md) |
-| **IOI 2026** | Участник HTC: Linux-окружения участников, виртуальные машины, отладка и офлайн-ресурсы. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/ioi-2026.md) · [Сайт](https://ioi2026.uz/) |
-| **cp.uz** | Справочник алгоритмов на узбекском языке, учебные маршруты и архив олимпиад. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/cp-uz.md) · [Код](https://github.com/cp-uz/cp-uz) · [Сайт](https://cp.uz/) |
-| **KuyLab** | Обучение фортепиано: MIDI, визуализация нот и пошаговая практика. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kuylab.md) · [Код](https://github.com/archon1999/kuylab) · [Сайт](https://kuylab.uz/) |
-| **Deenly** | Арабский язык, библиотека, календарь и напоминания в вебе и Telegram. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/deenly.md) · [Код](https://github.com/archon1999/DeenlyBot) · [Сайт](https://deenly.uz/) |
-| **KEPScience** | Интерактивная наука: статьи, атлас понятий, модели и учебные игры. | [О проекте](https://github.com/archon1999/engineering-portfolio/blob/main/projects/kepscience.md) · [Сайт](https://science.kep.uz/) |
-| **Rokirovka.uz** | Уроки шахмат на узбекском, тактические задачи, игры, турниры и анализ Stockfish. | [Кейс](https://github.com/archon1999/engineering-portfolio/blob/main/projects/rokirovka.md) · [Source](https://github.com/archon1999/rokirovka) · [Website](https://rokirovka.uz/) |
-
-[Архитектура и все 12 проектов](https://github.com/archon1999/engineering-portfolio)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/ru/work/kep/"><img src="assets/profile/kep.webp" alt="KEP.uz" width="100%"></a>
+      <p>Для <strong><a href="https://nazarbek.me/ru/work/kep/">KEP.uz</a></strong> я создал редактор и систему проверки решений. Она поддерживает <a href="https://lang.kep.uz/">KEPLang</a> — язык на основе хорезмского диалекта.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/ru/work/restoplus/"><img src="assets/profile/restoplus.webp" alt="Restoplus" width="100%"></a>
+      <p>Разработал кассовую систему <strong><a href="https://nazarbek.me/ru/work/restoplus/">Restoplus</a></strong> для ресторанов. Её используют <strong>более 200 заведений</strong>. Заказы можно принимать даже без интернета.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/ru/work/nexa/"><img src="assets/profile/nexa.webp" alt="Nexa TMS AI" width="100%"></a>
+      <p>В Newmax я руководил разработкой фронтенда <strong><a href="https://nazarbek.me/ru/work/nexa/">Nexa TMS AI</a></strong>. Сейчас пишу на React и Go инструменты для диспетчеров.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nazarbek.me/ru/work/het-billing/"><img src="assets/profile/het.webp" alt="HET Billing" width="100%"></a>
+      <p>В UZINFOCOM руководил командой из <strong>10 фронтенд-разработчиков</strong>. Мы создали <strong><a href="https://nazarbek.me/ru/work/het-billing/">HET Billing</a></strong> и личный кабинет для проверки счетов за электричество.</p>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>Команды и ответственность</summary>
+<summary>KEP.uz в цифрах</summary>
 
-**Newmax Group LLC:** Nexa TMS AI, Frontend Lead → Senior Full-Stack. **UZINFOCOM:** руководство frontend в HET Billing и full-stack работа над Energo Nazorat. **K-Tech (Khorezm Tech):** frontend Smart Billing 360. **Центр развития цифрового образования:** участник Host Technical Committee (HTC) IOI 2026, техническая работа по договору.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/kep-overview-dark.svg"><img src="assets/kep-overview-light.svg" alt="Пользователи, задачи, соревнования и решения на KEP.uz" width="100%"></picture>
+
+[KEP.uz](https://kep.uz/) · [Код фронтенда](https://github.com/archon1999/kep-frontend) · [Схема системы](https://github.com/users/archon1999/projects/1) · [KEPLang](https://lang.kep.uz/) · [Данные](data/products.json)
 
 </details>
 
-## Инженерный стек
+<details>
+<summary>Ещё восемь проектов</summary>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="React, TypeScript, Angular, MUI, Python, Django, FastAPI, Go, PostgreSQL, Redis, Docker, Linux, Git and C++" width="100%"></picture>
+- **[IOI 2026](https://nazarbek.me/ru/work/ioi-2026/)** — В составе технического комитета (HTC) готовил виртуальные машины Linux и инструменты для работы без интернета. Работал по контракту с Центром развития цифрового образования.
+- **[Energo Nazorat](https://nazarbek.me/ru/work/energo-nazorat/)** — В UZINFOCOM работал над мониторингом энергопотребления и отчётами на Angular и Django.
+- **[Smart Billing 360](https://nazarbek.me/ru/work/k-tech/)** — В K-Tech разрабатывал интерфейсы для расчёта платы за воду и электричество в Германии.
+- **[cp.uz](https://nazarbek.me/ru/work/cp-uz/)** — Справочник по алгоритмам на узбекском языке и архив олимпиадных задач. [Исходный код](https://github.com/cp-uz/cp-uz)
+- **[Rokirovka.uz](https://nazarbek.me/ru/work/rokirovka/)** — Уроки шахмат на узбекском языке, тактические задачи и анализ партий со Stockfish.
+- **[KuyLab](https://nazarbek.me/ru/work/kuylab/)** — Занятия на фортепиано с нотами и воспроизведением MIDI.
+- **[KEPScience](https://nazarbek.me/ru/work/kepscience/)** — Интерактивные модели, статьи и игры по естественным наукам.
+- **[Deenly](https://nazarbek.me/ru/work/deenly/)** — Уроки арабского, библиотека и напоминания на сайте и в Telegram.
 
-**Интерфейсы:** React · Angular · TypeScript · MUI · Figma<br>
-**Сервисы и данные:** Django/DRF · FastAPI · Go · PostgreSQL · Redis<br>
-**Инфраструктура и автоматизация:** Docker · Linux · Nginx · CI/CD · Selenium · боты<br>
-**Основа:** C++ · алгоритмы · структуры данных
+</details>
 
 ## Спортивное программирование
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/yandex-journey-dark.svg"><img src="assets/yandex-journey-light.svg" alt="Yandex Cup: semifinal in 2023, seventh in the 2024 final, Frontend winner in 2025" width="100%"></picture>
+[![Yandex Cup 2025, первое место в треке «Фронтенд», 158 баллов](assets/profile/yandex.webp)](https://new.contest.yandex.com/contests/86107/leaderboard)
 
-| Сезон | Результат |
-| --- | --- |
-| 2023 | Полуфинал |
-| 2024 | 7-е место в финале |
-| [2025](https://new.contest.yandex.com/contests/86107/leaderboard) | **Победа во Frontend** |
+В 2023 году дошёл до полуфинала Yandex Cup, в 2024-м занял седьмое место в финале, а в 2025-м [выиграл трек «Фронтенд»](https://new.contest.yandex.com/contests/86107/leaderboard), набрав **158 баллов**.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/codeforces-dark.svg"><img src="assets/codeforces-light.svg" alt="Odminbey — rated Codeforces contest history" width="100%"></picture>
+[Odminbey на Codeforces](https://codeforces.com/profile/Odminbey) · **Мастер** · Максимальный рейтинг **2157** · [Мои решения на C++](https://github.com/archon1999/competitive-programming)
 
 <details>
-<summary>Другие результаты соревнований</summary>
+<summary>ICPC, национальные соревнования и рейтинг Codeforces</summary>
 
 | Соревнование | Результат |
 | --- | --- |
@@ -87,39 +74,36 @@
 | [ICPC Uzbekistan · 2018–2019](https://neerc.ifmo.ru/archive/2019/uzbekistan/standings.html) | 2-е место · команда |
 | [ICPC Uzbekistan & Tajikistan · 2019–2020](https://official.contest.yandex.ru/uz2020/contest/23207/standings/) | 1-е место · команда |
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/codeforces-dark.svg"><img src="assets/codeforces-light.svg" alt="История рейтинга Odminbey на Codeforces" width="100%"></picture>
+
 </details>
 
-[C++ / Алгоритмы](https://github.com/archon1999/competitive-programming) · [Codeforces / Odminbey](https://codeforces.com/profile/Odminbey)
+### Соревнования, которые я помогал организовать
 
-## Организация олимпиад
-
-Организация и техническое обеспечение соревнований на KEP.uz и совместных мероприятий.
-
-| Соревнование | Вклад и масштаб |
-| --- | --- |
-| [KEP Junior Algorithmics · 2024](https://t.me/KEPuzChannel/1156) | Организатор · 200+ участников; два отбора и финал в Хорезме, июль 2024. |
-| [REVO CUP · 2025](https://revolution.uz/uz/blog/revo-cup-2025-programming-and-cybersecurity-contest) | Соорганизатор с REVO Global · спортивное программирование и CTF; онлайн-отборы и очный финал в Ургенче, апрель 2025. |
-
-[Соревнования и первоисточники](https://github.com/archon1999/engineering-portfolio/blob/main/community/olympiads.md)
-
-## Активность GitHub
-
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-stats-dark.svg"><img src="assets/github-stats-light.svg" alt="GitHub statistics" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Languages in public source repositories" width="49%"></picture>
-</p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="GitHub contribution calendar" width="100%"></picture>
+- **[REVO Cup 2026](https://kep.uz/revo-cup-2026)** — Составил задачи для всех трёх этапов и подготовил разборы на узбекском, русском и английском языках.
+- **[REVO Cup 2025](https://kep.uz/revo-cup-2025)** — Вместе с REVO Global организовал соревнования по программированию и кибербезопасности. Финал прошёл в Ургенче.
+- **[KEP Junior Algorithmics 2024](https://kep.uz/kep-junior-algorithmics-2024)** — Организовал два отборочных этапа и финал в Хорезме. В олимпиаде участвовали **более 200 человек**.
 
 <details>
-<summary>Серии активности</summary>
+<summary>Технологии и активность на GitHub</summary>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" alt="GitHub contribution streaks — Asia/Tashkent" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="Мои инструменты — React, TypeScript, Angular, MUI, Python, Django, FastAPI, Go, PostgreSQL, Redis, Docker, Linux, Git, C++" width="100%"></picture>
+
+Для дизайна использую Figma, на сервере настраиваю Nginx, а работу с браузером автоматизирую с помощью Selenium.
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-stats-dark.svg"><img src="assets/github-stats-light.svg" alt="Статистика GitHub" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Языки по объёму кода в открытых репозиториях" width="49%"></picture>
+</p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Календарь активности" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" alt="Дни активности подряд" width="100%"></picture>
+
+[Как считается статистика](PROFILE-ASSETS.md)
 
 </details>
 
-<sub>Карточки GitHub используют данные открытых репозиториев; доли языков отражают объём исходников. Счётчики активности могут включать итоги закрытой работы. [Инструменты и данные](PROFILE-ASSETS.md).</sub>
+---
 
-## Связаться
-
-[Telegram](https://t.me/archon1999) · [Email](mailto:nazarbek.baltabaev@gmail.com) · [Codeforces](https://codeforces.com/profile/Odminbey) · [FL.ru](https://www.fl.ru/users/nazarbek-baltab/portfolio/)
+[Мой путь в программировании](https://nazarbek.me/ru/journey/) · [GitHub](https://github.com/archon1999?tab=repositories) · [FL.ru](https://www.fl.ru/users/nazarbek-baltab/portfolio/) · [Почта](mailto:nazarbek.baltabaev@gmail.com)

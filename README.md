@@ -88,7 +88,7 @@ I reached the Yandex Cup semifinals in 2023, finished seventh in 2024 and [won t
 - **[REVO Cup 2025](https://kep.uz/revo-cup-2025)** — I co-organized the programming and cybersecurity competitions with REVO Global. We held the final in Urgench.
 - **[KEP Junior Algorithmics 2024](https://kep.uz/kep-junior-algorithmics-2024)** — I organized two qualifiers and a final in Khorezm for **200+ participants**.
 
-<details>
+<details open>
 <summary>Tools and GitHub activity</summary>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="Technologies I use — React, TypeScript, Angular, MUI, Python, Django, FastAPI, Go, PostgreSQL, Redis, Docker, Linux, Git, C++" width="100%"></picture>

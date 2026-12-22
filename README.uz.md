@@ -88,7 +88,7 @@ Yandex Cup’da 2023-yili yarim finalga chiqdim, 2024-yili finalda 7-o‘rinni o
 - **[REVO Cup 2025](https://kep.uz/revo-cup-2025)** — REVO Global bilan birga dasturlash va kiberxavfsizlik bo‘yicha musobaqa tashkil qildik. Final Urganchda bo‘lib o‘tdi.
 - **[KEP Junior Algorithmics 2024](https://kep.uz/kep-junior-algorithmics-2024)** — Xorazmda **200 dan ortiq ishtirokchi** uchun ikki saralash bosqichi va finalni tashkil qildim.
 
-<details>
+<details open>
 <summary>Texnologiyalar va GitHub’dagi faolligim</summary>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="Men ishlatadigan texnologiyalar — React, TypeScript, Angular, MUI, Python, Django, FastAPI, Go, PostgreSQL, Redis, Docker, Linux, Git, C++" width="100%"></picture>

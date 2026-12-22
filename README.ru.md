@@ -88,7 +88,7 @@
 - **[REVO Cup 2025](https://kep.uz/revo-cup-2025)** — Вместе с REVO Global организовал соревнования по программированию и кибербезопасности. Финал прошёл в Ургенче.
 - **[KEP Junior Algorithmics 2024](https://kep.uz/kep-junior-algorithmics-2024)** — Организовал два отборочных этапа и финал в Хорезме. В олимпиаде участвовали **более 200 человек**.
 
-<details>
+<details open>
 <summary>Технологии и активность на GitHub</summary>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit-light.svg" alt="Мои инструменты — React, TypeScript, Angular, MUI, Python, Django, FastAPI, Go, PostgreSQL, Redis, Docker, Linux, Git, C++" width="100%"></picture>

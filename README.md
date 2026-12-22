@@ -2,7 +2,7 @@
 
 **English** · [O‘zbekcha](README.uz.md) · [Русский](README.ru.md)
 
-I’m a software engineer from Urgench, Uzbekistan. I founded [KEP.uz](https://kep.uz/), where I write programming problems and run contests.
+I’m a software engineer from Urgench, Uzbekistan. At Newmax I work on logistics software. I also founded [KEP.uz](https://kep.uz/), where I write problems and run programming contests.
 
 [Portfolio](https://nazarbek.me/en/) · [CV (PDF)](https://nazarbek.me/cv/Nazarbek-Baltabaev-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/nazarbekbaltabaev/) · [Telegram](https://t.me/archon1999) · [Email](mailto:nazarbek.baltabaev@gmail.com)
 
@@ -31,12 +31,16 @@ I’m a software engineer from Urgench, Uzbekistan. I founded [KEP.uz](https://k
   </tr>
 </table>
 
+[**All 12 projects and how they work →**](https://github.com/archon1999/engineering-portfolio)
+
+**Explore the code** · [KEP.uz frontend](https://github.com/archon1999/kep-frontend) · [cp.uz algorithms](https://github.com/cp-uz/cp-uz) · [IOI 2026 virtual machine](https://github.com/ioi-2026/contestant-vm) · [Spring Boot](https://github.com/archon1999/exception-handling)
+
 <details>
 <summary>KEP.uz in numbers</summary>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/kep-overview-dark.svg"><img src="assets/kep-overview-light.svg" alt="KEP.uz users, problems, contests and submissions" width="100%"></picture>
 
-[KEP.uz](https://kep.uz/) · [Frontend code](https://github.com/archon1999/kep-frontend) · [System map](https://github.com/users/archon1999/projects/1) · [KEPLang](https://lang.kep.uz/) · [Data](data/products.json)
+[KEP.uz](https://kep.uz/) · [System map](https://github.com/users/archon1999/projects/1) · [KEPLang](https://lang.kep.uz/) · [Data](data/products.json)
 
 </details>
 
@@ -46,7 +50,7 @@ I’m a software engineer from Urgench, Uzbekistan. I founded [KEP.uz](https://k
 - **[IOI 2026](https://nazarbek.me/en/work/ioi-2026/)** — As a member of the Host Technical Committee, I prepared Linux virtual machines and offline tools for contestants under contract with the Digital Education Development Center.
 - **[Energo Nazorat](https://nazarbek.me/en/work/energo-nazorat/)** — I worked on energy monitoring and reports at UZINFOCOM using Angular and Django.
 - **[Smart Billing 360](https://nazarbek.me/en/work/k-tech/)** — At K-Tech I built interfaces for water and electricity billing in Germany.
-- **[cp.uz](https://nazarbek.me/en/work/cp-uz/)** — An Uzbek guide to algorithms with problems from past olympiads. [Source code](https://github.com/cp-uz/cp-uz)
+- **[cp.uz](https://nazarbek.me/en/work/cp-uz/)** — An Uzbek guide to algorithms with problems from past olympiads.
 - **[Rokirovka.uz](https://nazarbek.me/en/work/rokirovka/)** — Chess lessons in Uzbek, tactical puzzles and Stockfish analysis.
 - **[KuyLab](https://nazarbek.me/en/work/kuylab/)** — Piano practice with sheet music and MIDI playback.
 - **[KEPScience](https://nazarbek.me/en/work/kepscience/)** — Interactive science models, articles and games.
@@ -60,7 +64,7 @@ I’m a software engineer from Urgench, Uzbekistan. I founded [KEP.uz](https://k
 
 I reached the Yandex Cup semifinals in 2023, finished seventh in 2024 and [won the Frontend track in 2025](https://new.contest.yandex.com/contests/86107/leaderboard) with **158 points**.
 
-[Odminbey on Codeforces](https://codeforces.com/profile/Odminbey) · **Master** · Peak rating **2157** · [C++ solutions](https://github.com/archon1999/competitive-programming)
+[Odminbey on Codeforces](https://codeforces.com/profile/Odminbey) · **Master** · Peak rating **2157** · [C++ templates](https://github.com/archon1999/competitive-programming#template-library)
 
 <details>
 <summary>ICPC, national competitions and Codeforces history</summary>
@@ -106,4 +110,4 @@ I use Figma for design, Nginx to serve web apps and Selenium to automate browser
 
 ---
 
-[My programming journey](https://nazarbek.me/en/journey/) · [GitHub](https://github.com/archon1999?tab=repositories) · [FL.ru](https://www.fl.ru/users/nazarbek-baltab/portfolio/) · [Email](mailto:nazarbek.baltabaev@gmail.com)
+[My programming journey](https://nazarbek.me/en/journey/) · [Freelance work](https://www.fl.ru/users/nazarbek-baltab/portfolio/) · [More repositories](https://github.com/archon1999?tab=repositories)

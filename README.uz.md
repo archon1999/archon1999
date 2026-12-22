@@ -2,7 +2,7 @@
 
 [English](README.md) · **O‘zbekcha** · [Русский](README.ru.md)
 
-Men urganchlik dasturchiman. [KEP.uz](https://kep.uz/) platformasiga asos solganman. U yerda dasturlash bo‘yicha masalalar tuzaman va musobaqalar o‘tkazaman.
+Men urganchlik dasturchiman. Newmax’da logistika uchun dastur yozaman. O‘zim asos solgan [KEP.uz](https://kep.uz/) platformasida masalalar tuzaman va musobaqalar o‘tkazaman.
 
 [Portfolio](https://nazarbek.me/uz/) · [CV (PDF)](https://nazarbek.me/cv/Nazarbek-Baltabaev-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/nazarbekbaltabaev/) · [Telegram](https://t.me/archon1999) · [Email](mailto:nazarbek.baltabaev@gmail.com)
 
@@ -31,12 +31,16 @@ Men urganchlik dasturchiman. [KEP.uz](https://kep.uz/) platformasiga asos solgan
   </tr>
 </table>
 
+[**12 ta loyihaning tuzilishi va ulardagi rolim →**](https://github.com/archon1999/engineering-portfolio/blob/main/README.uz.md)
+
+**Ochiq kod** · [KEP.uz frontend](https://github.com/archon1999/kep-frontend) · [cp.uz algoritmlari](https://github.com/cp-uz/cp-uz) · [IOI 2026 virtual mashinasi](https://github.com/ioi-2026/contestant-vm) · [Spring Boot](https://github.com/archon1999/exception-handling)
+
 <details>
 <summary>KEP.uz raqamlarda</summary>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/kep-overview-dark.svg"><img src="assets/kep-overview-light.svg" alt="KEP.uz foydalanuvchilari, masalalar, musobaqalar va yuborilgan yechimlar" width="100%"></picture>
 
-[KEP.uz](https://kep.uz/) · [Frontend kodi](https://github.com/archon1999/kep-frontend) · [Tizim sxemasi](https://github.com/users/archon1999/projects/1) · [KEPLang](https://lang.kep.uz/) · [Ma’lumotlar](data/products.json)
+[KEP.uz](https://kep.uz/) · [Tizim sxemasi](https://github.com/users/archon1999/projects/1) · [KEPLang](https://lang.kep.uz/) · [Ma’lumotlar](data/products.json)
 
 </details>
 
@@ -46,7 +50,7 @@ Men urganchlik dasturchiman. [KEP.uz](https://kep.uz/) platformasiga asos solgan
 - **[IOI 2026](https://nazarbek.me/uz/work/ioi-2026/)** — Raqamli ta’limni rivojlantirish markazi bilan shartnoma asosida texnik qo‘mita (HTC) a’zosi sifatida ishtirokchilar uchun Linux virtual mashinalari va oflayn vositalarni tayyorladim.
 - **[Energo Nazorat](https://nazarbek.me/uz/work/energo-nazorat/)** — UZINFOCOM’da Angular va Django yordamida energiya sarfini kuzatish va hisobot tayyorlash ustida ishladim.
 - **[Smart Billing 360](https://nazarbek.me/uz/work/k-tech/)** — K-Tech’da Germaniyadagi uylar uchun suv va elektr hisob-kitobi interfeyslarini yaratdim.
-- **[cp.uz](https://nazarbek.me/uz/work/cp-uz/)** — Algoritmlar bo‘yicha o‘zbekcha qo‘llanma va olimpiada masalalari arxivi. [Manba kodi](https://github.com/cp-uz/cp-uz)
+- **[cp.uz](https://nazarbek.me/uz/work/cp-uz/)** — Algoritmlar bo‘yicha o‘zbekcha qo‘llanma va olimpiada masalalari arxivi.
 - **[Rokirovka.uz](https://nazarbek.me/uz/work/rokirovka/)** — O‘zbekcha shaxmat darslari, taktik masalalar va Stockfish yordamida tahlil.
 - **[KuyLab](https://nazarbek.me/uz/work/kuylab/)** — Nota va MIDI yordamida pianino chalishni mashq qilish.
 - **[KEPScience](https://nazarbek.me/uz/work/kepscience/)** — Tabiiy fanlarga oid interaktiv modellar, maqolalar va o‘yinlar.
@@ -60,7 +64,7 @@ Men urganchlik dasturchiman. [KEP.uz](https://kep.uz/) platformasiga asos solgan
 
 Yandex Cup’da 2023-yili yarim finalga chiqdim, 2024-yili finalda 7-o‘rinni oldim. 2025-yili esa **158 ball** bilan [Frontend yo‘nalishida g‘olib bo‘ldim](https://new.contest.yandex.com/contests/86107/leaderboard).
 
-[Codeforces’da Odminbey](https://codeforces.com/profile/Odminbey) · **Master** · Eng yuqori reytingim **2157** · [C++ yechimlarim](https://github.com/archon1999/competitive-programming)
+[Codeforces’da Odminbey](https://codeforces.com/profile/Odminbey) · **Master** · Eng yuqori reytingim **2157** · [C++ shablonlari](https://github.com/archon1999/competitive-programming#template-library)
 
 <details>
 <summary>ICPC, respublika musobaqalari va Codeforces reytingim</summary>
@@ -106,4 +110,4 @@ Dizayn uchun Figma, serverda Nginx, brauzerdagi ishlarni avtomatlashtirish uchun
 
 ---
 
-[Dasturlashdagi yo‘lim](https://nazarbek.me/uz/journey/) · [GitHub](https://github.com/archon1999?tab=repositories) · [FL.ru](https://www.fl.ru/users/nazarbek-baltab/portfolio/) · [Email](mailto:nazarbek.baltabaev@gmail.com)
+[Dasturlashdagi yo‘lim](https://nazarbek.me/uz/journey/) · [Frilans ishlarim](https://www.fl.ru/users/nazarbek-baltab/portfolio/) · [Boshqa repolar](https://github.com/archon1999?tab=repositories)

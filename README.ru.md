@@ -2,7 +2,7 @@
 
 [English](README.md) · [O‘zbekcha](README.uz.md) · **Русский**
 
-Я разработчик из Ургенча, Узбекистан. Основал [KEP.uz](https://kep.uz/), где составляю задачи и провожу соревнования по программированию.
+Я разработчик из Ургенча, Узбекистан. В Newmax работаю над программой для логистики. Ещё я основал [KEP.uz](https://kep.uz/), где составляю задачи и провожу соревнования по программированию.
 
 [Портфолио](https://nazarbek.me/ru/) · [CV (PDF)](https://nazarbek.me/cv/Nazarbek-Baltabaev-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/nazarbekbaltabaev/) · [Telegram](https://t.me/archon1999) · [Почта](mailto:nazarbek.baltabaev@gmail.com)
 
@@ -31,12 +31,16 @@
   </tr>
 </table>
 
+[**Как устроены все 12 проектов →**](https://github.com/archon1999/engineering-portfolio/blob/main/README.ru.md)
+
+**Открытый код** · [Фронтенд KEP.uz](https://github.com/archon1999/kep-frontend) · [Алгоритмы cp.uz](https://github.com/cp-uz/cp-uz) · [Виртуальная машина IOI 2026](https://github.com/ioi-2026/contestant-vm) · [Spring Boot](https://github.com/archon1999/exception-handling)
+
 <details>
 <summary>KEP.uz в цифрах</summary>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/kep-overview-dark.svg"><img src="assets/kep-overview-light.svg" alt="Пользователи, задачи, соревнования и решения на KEP.uz" width="100%"></picture>
 
-[KEP.uz](https://kep.uz/) · [Код фронтенда](https://github.com/archon1999/kep-frontend) · [Схема системы](https://github.com/users/archon1999/projects/1) · [KEPLang](https://lang.kep.uz/) · [Данные](data/products.json)
+[KEP.uz](https://kep.uz/) · [Схема системы](https://github.com/users/archon1999/projects/1) · [KEPLang](https://lang.kep.uz/) · [Данные](data/products.json)
 
 </details>
 
@@ -46,7 +50,7 @@
 - **[IOI 2026](https://nazarbek.me/ru/work/ioi-2026/)** — В составе технического комитета (HTC) готовил виртуальные машины Linux и инструменты для работы без интернета. Работал по контракту с Центром развития цифрового образования.
 - **[Energo Nazorat](https://nazarbek.me/ru/work/energo-nazorat/)** — В UZINFOCOM работал над мониторингом энергопотребления и отчётами на Angular и Django.
 - **[Smart Billing 360](https://nazarbek.me/ru/work/k-tech/)** — В K-Tech разрабатывал интерфейсы для расчёта платы за воду и электричество в Германии.
-- **[cp.uz](https://nazarbek.me/ru/work/cp-uz/)** — Справочник по алгоритмам на узбекском языке и архив олимпиадных задач. [Исходный код](https://github.com/cp-uz/cp-uz)
+- **[cp.uz](https://nazarbek.me/ru/work/cp-uz/)** — Справочник по алгоритмам на узбекском языке и архив олимпиадных задач.
 - **[Rokirovka.uz](https://nazarbek.me/ru/work/rokirovka/)** — Уроки шахмат на узбекском языке, тактические задачи и анализ партий со Stockfish.
 - **[KuyLab](https://nazarbek.me/ru/work/kuylab/)** — Занятия на фортепиано с нотами и воспроизведением MIDI.
 - **[KEPScience](https://nazarbek.me/ru/work/kepscience/)** — Интерактивные модели, статьи и игры по естественным наукам.
@@ -60,7 +64,7 @@
 
 В 2023 году дошёл до полуфинала Yandex Cup, в 2024-м занял седьмое место в финале, а в 2025-м [выиграл трек «Фронтенд»](https://new.contest.yandex.com/contests/86107/leaderboard), набрав **158 баллов**.
 
-[Odminbey на Codeforces](https://codeforces.com/profile/Odminbey) · **Мастер** · Максимальный рейтинг **2157** · [Мои решения на C++](https://github.com/archon1999/competitive-programming)
+[Odminbey на Codeforces](https://codeforces.com/profile/Odminbey) · **Мастер** · Максимальный рейтинг **2157** · [Шаблоны C++](https://github.com/archon1999/competitive-programming#template-library)
 
 <details>
 <summary>ICPC, национальные соревнования и рейтинг Codeforces</summary>
@@ -106,4 +110,4 @@
 
 ---
 
-[Мой путь в программировании](https://nazarbek.me/ru/journey/) · [GitHub](https://github.com/archon1999?tab=repositories) · [FL.ru](https://www.fl.ru/users/nazarbek-baltab/portfolio/) · [Почта](mailto:nazarbek.baltabaev@gmail.com)
+[Мой путь в программировании](https://nazarbek.me/ru/journey/) · [Фриланс](https://www.fl.ru/users/nazarbek-baltab/portfolio/) · [Другие репозитории](https://github.com/archon1999?tab=repositories)

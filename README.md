@@ -74,6 +74,7 @@ I reached the Yandex Cup semifinals in 2023, finished seventh in 2024 and [won t
 | [Robocoders 2019](https://kun.uz/ru/news/2019/02/24/v-uzbekistane-opredelili-pobediteley-finalnogo-tura-konkursa-robocoders-2019) | 1st · youth category |
 | [IT Park Cup 2020](https://it-park.uz/ru/itpark/news/pobediteli-chempionata-po-sportivnomu-programmirovaniyu-s-prizovym-fondom-v-30-000) | 2nd · Division A |
 | [Education Quality Inspectorate · 2020](https://t.me/uztdi/1065) | 2nd · student category · 7 solved |
+| [IT Marafon 2022](https://robocontest.uz/contests/138?tab=standings) | 1st of 37 teams · MimCpAs · 8 of 9 solved |
 | [ICPC Uzbekistan · 2017–2018](https://neerc.ifmo.ru/archive/2018/uzbekistan/standings.html) | 1st · team |
 | [ICPC Uzbekistan · 2018–2019](https://neerc.ifmo.ru/archive/2019/uzbekistan/standings.html) | 2nd · team |
 | [ICPC Uzbekistan & Tajikistan · 2019–2020](https://official.contest.yandex.ru/uz2020/contest/23207/standings/) | 1st · team |

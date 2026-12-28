@@ -74,6 +74,7 @@ Yandex Cup’da 2023-yili yarim finalga chiqdim, 2024-yili finalda 7-o‘rinni o
 | [Robocoders 2019](https://kun.uz/ru/news/2019/02/24/v-uzbekistane-opredelili-pobediteley-finalnogo-tura-konkursa-robocoders-2019) | 1-o‘rin · yoshlar yo‘nalishi |
 | [IT Park Cup 2020](https://it-park.uz/ru/itpark/news/pobediteli-chempionata-po-sportivnomu-programmirovaniyu-s-prizovym-fondom-v-30-000) | 2-o‘rin · A divizioni |
 | [Ta’lim sifatini nazorat qilish inspeksiyasi · 2020](https://t.me/uztdi/1065) | 2-o‘rin · talabalar · 7 ta masala |
+| [IT Marafon 2022](https://robocontest.uz/contests/138?tab=standings) | 1-o‘rin · 37 ta jamoa · MimCpAs · 8/9 masala |
 | [ICPC Uzbekistan · 2017–2018](https://neerc.ifmo.ru/archive/2018/uzbekistan/standings.html) | 1-o‘rin · jamoa |
 | [ICPC Uzbekistan · 2018–2019](https://neerc.ifmo.ru/archive/2019/uzbekistan/standings.html) | 2-o‘rin · jamoa |
 | [ICPC Uzbekistan & Tajikistan · 2019–2020](https://official.contest.yandex.ru/uz2020/contest/23207/standings/) | 1-o‘rin · jamoa |
